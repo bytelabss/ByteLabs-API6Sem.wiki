@@ -8,6 +8,6 @@
 
 ### Não-funcionais:
 - 1º - Documentação das tecnologias e banco de dados escolhidos para o projeto, com justificativas, e documentação das rotas da API criada no backend.
-- 2º - Implementação de aspectos da LGPD para garantir a segurança na manipulação dos dados do usuário.
+- 2º - Implementação de aspectos da LGPD para garantir a segurança e a proteção do usuário durante a manipulação de seus dados.
 - 3º - Criação de um repositório de documentação especial sobre o produto.
 - 4º - Criação do modelo MER do banco de dados relacional.
