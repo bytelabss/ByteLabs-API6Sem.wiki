@@ -8,3 +8,5 @@ Entregas da Sprint:
 [Acesse o código da entrega (repositório front-end)](https://github.com/bytelabss/frontend-dataforest/releases/tag/v3.0.0)
 
 [Acesse o código da entrega (repositório back-end)](https://github.com/bytelabss/backend-dataforest/releases/tag/v3.0.0)
+
+![Gráfico Burdown Sprint 3](https://imgur.com/a/NjGIRL5)
